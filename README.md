@@ -7,11 +7,14 @@ O objetivo é consolidar conceitos de **programação estruturada** e **orientad
 
 ## 📚 Conteúdos abordados  
 
-- **Estrutura de dados**  
-- **Variáveis e tipos de dados**  
-- **Condicionais**  
-- **Estruturas de loop**  
-- **Programação orientada a objetos (POO)**  
+- **Programação orientada a objetos (POO)**
+- **Abstração**
+- **Encapsulamento**  
+- **Herança**
+- **Herança Múltipla**
+- **Polimorfismo**
+- **Decoradores**
+- **Decoradores Comuns**
 
 ---
 
